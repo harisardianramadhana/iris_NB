@@ -1,0 +1,44 @@
+{
+  "80:20": {
+    "akurasi": {
+      "Gaussian": 0.9666666666666667,
+      "Multinomial": 0.5666666666666667,
+      "Bernoulli": 0.2
+    },
+    "file_model": "nb_80_20.pkl"
+  },
+  "70:30": {
+    "akurasi": {
+      "Gaussian": 1.0,
+      "Multinomial": 0.6,
+      "Bernoulli": 0.24444444444444444
+    },
+    "file_model": "nb_70_30.pkl"
+  },
+  "60:40": {
+    "akurasi": {
+      "Gaussian": 0.9333333333333333,
+      "Multinomial": 0.8833333333333333,
+      "Bernoulli": 0.26666666666666666
+    },
+    "file_model": "nb_60_40.pkl"
+  },
+  "_rentang_fitur": {
+    "SepalLengthCm": [
+      4.3,
+      7.9
+    ],
+    "SepalWidthCm": [
+      2.0,
+      4.4
+    ],
+    "PetalLengthCm": [
+      1.0,
+      6.9
+    ],
+    "PetalWidthCm": [
+      0.1,
+      2.5
+    ]
+  }
+}
